@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="css/styles.css" />
+		<link rel="stylesheet" href="css/login.css" />
+	</head>
+	<body class="login-page">
+		<video
+			autoplay
+			muted
+			playsinline
+			loop
+			preload="auto"
+			type="video/mp4"
+			src="assets/download.mp4"
+			id="background video"></video>
+		<main>
+			<form id="loginForm" class="login-form">
+				<label>
+					Email
+					<input id="email" name="email" type="email" autocomplete="email" required />
+				</label>
+
+				<label>
+					Password
+					<input id="password" name="password" type="password" autocomplete="current-password" required />
+				</label>
+
+				<button id="loginBtn" type="submit">Sign in</button>
+
+				<p id="message"></p>
+			</form>
+		</main>
+		<script type="module">
+			// import { signIn } from "/js/auth.js";
+			import { initLoginForm } from "/js/auth/login.js";
+			initLoginForm();
+		</script>
+	</body>
+</html>
